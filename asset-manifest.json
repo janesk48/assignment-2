@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/wsfgtyui/static/css/main.d6cd28ff.css",
+    "main.js": "/wsfgtyui/static/js/main.ec0af1c6.js",
+    "index.html": "/wsfgtyui/index.html",
+    "main.d6cd28ff.css.map": "/wsfgtyui/static/css/main.d6cd28ff.css.map",
+    "main.ec0af1c6.js.map": "/wsfgtyui/static/js/main.ec0af1c6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6cd28ff.css",
+    "static/js/main.ec0af1c6.js"
+  ]
+}
